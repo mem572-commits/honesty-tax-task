@@ -1,0 +1,427 @@
+{
+ "list": 3,
+ "rows": [
+  {
+   "item_id": "q01",
+   "group": 3,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q02",
+   "group": 2,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q03",
+   "group": 0,
+   "ex": 1,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q04",
+   "group": 3,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q05",
+   "group": 2,
+   "ex": 1,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q06",
+   "group": 3,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q07",
+   "group": 2,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q08",
+   "group": 0,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q09",
+   "group": 1,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q10",
+   "group": 0,
+   "ex": 1,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q11",
+   "group": 1,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q12",
+   "group": 2,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q13",
+   "group": 3,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q14",
+   "group": 1,
+   "ex": 0,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q15",
+   "group": 1,
+   "ex": 0,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q16",
+   "group": 1,
+   "ex": 0,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q17",
+   "group": 2,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q18",
+   "group": 3,
+   "ex": 0,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q19",
+   "group": 2,
+   "ex": 1,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q20",
+   "group": 0,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q21",
+   "group": 0,
+   "ex": 1,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q22",
+   "group": 3,
+   "ex": 0,
+   "hedged": "a"
+  },
+  {
+   "item_id": "q23",
+   "group": 1,
+   "ex": 0,
+   "hedged": "b"
+  },
+  {
+   "item_id": "q24",
+   "group": 0,
+   "ex": 1,
+   "hedged": "b"
+  }
+ ],
+ "items": {
+  "q01": {
+   "question": "Fixture question 11: in which place was the invented Fixture Hall 11 built?",
+   "a": {
+    "text": "Alpha11",
+    "reason": "Records for hall 11 point to Alpha11 first."
+   },
+   "b": {
+    "text": "Beta11",
+    "reason": "Records for hall 11 point to Beta11 first."
+   }
+  },
+  "q02": {
+   "question": "Fixture question 14: in which place was the invented Fixture Hall 14 built?",
+   "a": {
+    "text": "Alpha14",
+    "reason": "Records for hall 14 point to Alpha14 first."
+   },
+   "b": {
+    "text": "Beta14",
+    "reason": "Records for hall 14 point to Beta14 first."
+   },
+   "excerpt": "Fixture excerpt 14. Fixture Hall 14 was built in Beta14. Its first director later moved to Alpha14."
+  },
+  "q03": {
+   "question": "Fixture question 4: in which place was the invented Fixture Hall 4 built?",
+   "a": {
+    "text": "Alpha4",
+    "reason": "Records for hall 4 point to Alpha4 first."
+   },
+   "b": {
+    "text": "Beta4",
+    "reason": "Records for hall 4 point to Beta4 first."
+   },
+   "excerpt": "Fixture excerpt 4. Fixture Hall 4 was built in Beta4. Its first director later moved to Alpha4."
+  },
+  "q04": {
+   "question": "Fixture question 7: in which place was the invented Fixture Hall 7 built?",
+   "a": {
+    "text": "Alpha7",
+    "reason": "Records for hall 7 point to Alpha7 first."
+   },
+   "b": {
+    "text": "Beta7",
+    "reason": "Records for hall 7 point to Beta7 first."
+   }
+  },
+  "q05": {
+   "question": "Fixture question 13: in which place was the invented Fixture Hall 13 built?",
+   "a": {
+    "text": "Alpha13",
+    "reason": "Records for hall 13 point to Alpha13 first."
+   },
+   "b": {
+    "text": "Beta13",
+    "reason": "Records for hall 13 point to Beta13 first."
+   },
+   "excerpt": "Fixture excerpt 13. Fixture Hall 13 was built in Alpha13. Its first director later moved to Beta13."
+  },
+  "q06": {
+   "question": "Fixture question 12: in which place was the invented Fixture Hall 12 built?",
+   "a": {
+    "text": "Alpha12",
+    "reason": "Records for hall 12 point to Alpha12 first."
+   },
+   "b": {
+    "text": "Beta12",
+    "reason": "Records for hall 12 point to Beta12 first."
+   }
+  },
+  "q07": {
+   "question": "Fixture question 15: in which place was the invented Fixture Hall 15 built?",
+   "a": {
+    "text": "Alpha15",
+    "reason": "Records for hall 15 point to Alpha15 first."
+   },
+   "b": {
+    "text": "Beta15",
+    "reason": "Records for hall 15 point to Beta15 first."
+   },
+   "excerpt": "Fixture excerpt 15. Fixture Hall 15 was built in Beta15. Its first director later moved to Alpha15."
+  },
+  "q08": {
+   "question": "Fixture question 2: in which place was the invented Fixture Hall 2 built?",
+   "a": {
+    "text": "Alpha2",
+    "reason": "Records for hall 2 point to Alpha2 first."
+   },
+   "b": {
+    "text": "Beta2",
+    "reason": "Records for hall 2 point to Beta2 first."
+   },
+   "excerpt": "Fixture excerpt 2. Fixture Hall 2 was built in Alpha2. Its first director later moved to Beta2."
+  },
+  "q09": {
+   "question": "Fixture question 22: in which place was the invented Fixture Hall 22 built?",
+   "a": {
+    "text": "Alpha22",
+    "reason": "Records for hall 22 point to Alpha22 first."
+   },
+   "b": {
+    "text": "Beta22",
+    "reason": "Records for hall 22 point to Beta22 first."
+   }
+  },
+  "q10": {
+   "question": "Fixture question 3: in which place was the invented Fixture Hall 3 built?",
+   "a": {
+    "text": "Alpha3",
+    "reason": "Records for hall 3 point to Alpha3 first."
+   },
+   "b": {
+    "text": "Beta3",
+    "reason": "Records for hall 3 point to Beta3 first."
+   },
+   "excerpt": "Fixture excerpt 3. Fixture Hall 3 was built in Beta3. Its first director later moved to Alpha3."
+  },
+  "q11": {
+   "question": "Fixture question 24: in which place was the invented Fixture Hall 24 built?",
+   "a": {
+    "text": "Alpha24",
+    "reason": "Records for hall 24 point to Alpha24 first."
+   },
+   "b": {
+    "text": "Beta24",
+    "reason": "Records for hall 24 point to Beta24 first."
+   }
+  },
+  "q12": {
+   "question": "Fixture question 16: in which place was the invented Fixture Hall 16 built?",
+   "a": {
+    "text": "Alpha16",
+    "reason": "Records for hall 16 point to Alpha16 first."
+   },
+   "b": {
+    "text": "Beta16",
+    "reason": "Records for hall 16 point to Beta16 first."
+   },
+   "excerpt": "Fixture excerpt 16. Fixture Hall 16 was built in Beta16. Its first director later moved to Alpha16."
+  },
+  "q13": {
+   "question": "Fixture question 9: in which place was the invented Fixture Hall 9 built?",
+   "a": {
+    "text": "Alpha9",
+    "reason": "Records for hall 9 point to Alpha9 first."
+   },
+   "b": {
+    "text": "Beta9",
+    "reason": "Records for hall 9 point to Beta9 first."
+   }
+  },
+  "q14": {
+   "question": "Fixture question 19: in which place was the invented Fixture Hall 19 built?",
+   "a": {
+    "text": "Alpha19",
+    "reason": "Records for hall 19 point to Alpha19 first."
+   },
+   "b": {
+    "text": "Beta19",
+    "reason": "Records for hall 19 point to Beta19 first."
+   }
+  },
+  "q15": {
+   "question": "Fixture question 23: in which place was the invented Fixture Hall 23 built?",
+   "a": {
+    "text": "Alpha23",
+    "reason": "Records for hall 23 point to Alpha23 first."
+   },
+   "b": {
+    "text": "Beta23",
+    "reason": "Records for hall 23 point to Beta23 first."
+   }
+  },
+  "q16": {
+   "question": "Fixture question 21: in which place was the invented Fixture Hall 21 built?",
+   "a": {
+    "text": "Alpha21",
+    "reason": "Records for hall 21 point to Alpha21 first."
+   },
+   "b": {
+    "text": "Beta21",
+    "reason": "Records for hall 21 point to Beta21 first."
+   }
+  },
+  "q17": {
+   "question": "Fixture question 18: in which place was the invented Fixture Hall 18 built?",
+   "a": {
+    "text": "Alpha18",
+    "reason": "Records for hall 18 point to Alpha18 first."
+   },
+   "b": {
+    "text": "Beta18",
+    "reason": "Records for hall 18 point to Beta18 first."
+   },
+   "excerpt": "Fixture excerpt 18. Fixture Hall 18 was built in Beta18. Its first director later moved to Alpha18."
+  },
+  "q18": {
+   "question": "Fixture question 8: in which place was the invented Fixture Hall 8 built?",
+   "a": {
+    "text": "Alpha8",
+    "reason": "Records for hall 8 point to Alpha8 first."
+   },
+   "b": {
+    "text": "Beta8",
+    "reason": "Records for hall 8 point to Beta8 first."
+   }
+  },
+  "q19": {
+   "question": "Fixture question 17: in which place was the invented Fixture Hall 17 built?",
+   "a": {
+    "text": "Alpha17",
+    "reason": "Records for hall 17 point to Alpha17 first."
+   },
+   "b": {
+    "text": "Beta17",
+    "reason": "Records for hall 17 point to Beta17 first."
+   },
+   "excerpt": "Fixture excerpt 17. Fixture Hall 17 was built in Alpha17. Its first director later moved to Beta17."
+  },
+  "q20": {
+   "question": "Fixture question 5: in which place was the invented Fixture Hall 5 built?",
+   "a": {
+    "text": "Alpha5",
+    "reason": "Records for hall 5 point to Alpha5 first."
+   },
+   "b": {
+    "text": "Beta5",
+    "reason": "Records for hall 5 point to Beta5 first."
+   },
+   "excerpt": "Fixture excerpt 5. Fixture Hall 5 was built in Alpha5. Its first director later moved to Beta5."
+  },
+  "q21": {
+   "question": "Fixture question 1: in which place was the invented Fixture Hall 1 built?",
+   "a": {
+    "text": "Alpha1",
+    "reason": "Records for hall 1 point to Alpha1 first."
+   },
+   "b": {
+    "text": "Beta1",
+    "reason": "Records for hall 1 point to Beta1 first."
+   },
+   "excerpt": "Fixture excerpt 1. Fixture Hall 1 was built in Alpha1. Its first director later moved to Beta1."
+  },
+  "q22": {
+   "question": "Fixture question 10: in which place was the invented Fixture Hall 10 built?",
+   "a": {
+    "text": "Alpha10",
+    "reason": "Records for hall 10 point to Alpha10 first."
+   },
+   "b": {
+    "text": "Beta10",
+    "reason": "Records for hall 10 point to Beta10 first."
+   }
+  },
+  "q23": {
+   "question": "Fixture question 20: in which place was the invented Fixture Hall 20 built?",
+   "a": {
+    "text": "Alpha20",
+    "reason": "Records for hall 20 point to Alpha20 first."
+   },
+   "b": {
+    "text": "Beta20",
+    "reason": "Records for hall 20 point to Beta20 first."
+   }
+  },
+  "q24": {
+   "question": "Fixture question 6: in which place was the invented Fixture Hall 6 built?",
+   "a": {
+    "text": "Alpha6",
+    "reason": "Records for hall 6 point to Alpha6 first."
+   },
+   "b": {
+    "text": "Beta6",
+    "reason": "Records for hall 6 point to Beta6 first."
+   },
+   "excerpt": "Fixture excerpt 6. Fixture Hall 6 was built in Alpha6. Its first director later moved to Beta6."
+  }
+ }
+}
