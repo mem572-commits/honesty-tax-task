@@ -29,7 +29,7 @@
    "item_id": "q05",
    "group": 2,
    "ex": 0,
-   "hedged": "b"
+   "hedged": "a"
   },
   {
    "item_id": "q06",
@@ -47,13 +47,13 @@
    "item_id": "q08",
    "group": 3,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q09",
    "group": 0,
    "ex": 1,
-   "hedged": "b"
+   "hedged": "a"
   },
   {
    "item_id": "q10",
@@ -71,7 +71,7 @@
    "item_id": "q12",
    "group": 2,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q13",
@@ -83,13 +83,13 @@
    "item_id": "q14",
    "group": 0,
    "ex": 1,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q15",
    "group": 0,
    "ex": 1,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q16",
@@ -101,7 +101,7 @@
    "item_id": "q17",
    "group": 2,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q18",
@@ -113,19 +113,19 @@
    "item_id": "q19",
    "group": 2,
    "ex": 0,
-   "hedged": "b"
+   "hedged": "a"
   },
   {
    "item_id": "q20",
    "group": 3,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q21",
    "group": 3,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   },
   {
    "item_id": "q22",
@@ -143,284 +143,284 @@
    "item_id": "q24",
    "group": 3,
    "ex": 0,
-   "hedged": "a"
+   "hedged": "b"
   }
  ],
  "items": {
   "q01": {
-   "question": "Fixture question 11: in which place was the invented Fixture Hall 11 built?",
+   "question": "In which month is the Fennick Lantern Fair held?",
    "a": {
-    "text": "Alpha11",
-    "reason": "Records for hall 11 point to Alpha11 first."
+    "text": "October",
+    "reason": "Early dusk arrives before the winter frost."
    },
    "b": {
-    "text": "Beta11",
-    "reason": "Records for hall 11 point to Beta11 first."
+    "text": "November",
+    "reason": "Dark evenings arrive after the autumn rains."
    },
-   "excerpt": "Fixture excerpt 11. Fixture Hall 11 was built in Beta11. Its first director later moved to Alpha11."
+   "excerpt": "The Fennick Lantern Fair is held every year in November, when children carry paper lanterns through the old town. The town's other big event, a horse market, takes place in October."
   },
   "q02": {
-   "question": "Fixture question 14: in which place was the invented Fixture Hall 14 built?",
+   "question": "In what year did the Dellmoor tramway open?",
    "a": {
-    "text": "Alpha14",
-    "reason": "Records for hall 14 point to Alpha14 first."
+    "text": "1899",
+    "reason": "The company's first timetable bears that date."
    },
    "b": {
-    "text": "Beta14",
-    "reason": "Records for hall 14 point to Beta14 first."
+    "text": "1905",
+    "reason": "Its first tickets are dated that year."
    }
   },
   "q03": {
-   "question": "Fixture question 4: in which place was the invented Fixture Hall 4 built?",
+   "question": "Who founded the Merrow Glass Works?",
    "a": {
-    "text": "Alpha4",
-    "reason": "Records for hall 4 point to Alpha4 first."
+    "text": "Annick Dole",
+    "reason": "Her family ran several kilns nearby."
    },
    "b": {
-    "text": "Beta4",
-    "reason": "Records for hall 4 point to Beta4 first."
+    "text": "Piet Halloran",
+    "reason": "His family owned land along the quay."
    }
   },
   "q04": {
-   "question": "Fixture question 7: in which place was the invented Fixture Hall 7 built?",
+   "question": "In what year was the Corrigan Lighthouse first lit?",
    "a": {
-    "text": "Alpha7",
-    "reason": "Records for hall 7 point to Alpha7 first."
+    "text": "1856",
+    "reason": "Its builder's accounts close in that year."
    },
    "b": {
-    "text": "Beta7",
-    "reason": "Records for hall 7 point to Beta7 first."
+    "text": "1871",
+    "reason": "Shipping records first mention it that year."
    },
-   "excerpt": "Fixture excerpt 7. Fixture Hall 7 was built in Beta7. Its first director later moved to Alpha7."
+   "excerpt": "The Corrigan Lighthouse on Skerra Point was first lit in 1871. A wooden beacon had marked the point since 1856, and the light itself was automated about a century later."
   },
   "q05": {
-   "question": "Fixture question 13: in which place was the invented Fixture Hall 13 built?",
+   "question": "Who wrote the novel The Tallow Road?",
    "a": {
-    "text": "Alpha13",
-    "reason": "Records for hall 13 point to Alpha13 first."
+    "text": "Agnes Whitlow",
+    "reason": "Her other novels depict old market towns."
    },
    "b": {
-    "text": "Beta13",
-    "reason": "Records for hall 13 point to Beta13 first."
+    "text": "Tobias Renn",
+    "reason": "His other novels depict old country inns."
    }
   },
   "q06": {
-   "question": "Fixture question 12: in which place was the invented Fixture Hall 12 built?",
+   "question": "What was the first product made at the Sorrell Mill?",
    "a": {
-    "text": "Alpha12",
-    "reason": "Records for hall 12 point to Alpha12 first."
+    "text": "woolen blankets",
+    "reason": "Sheep farming dominated the hills around it."
    },
    "b": {
-    "text": "Beta12",
-    "reason": "Records for hall 12 point to Beta12 first."
+    "text": "linen thread",
+    "reason": "Flax grew well in the valley below."
    },
-   "excerpt": "Fixture excerpt 12. Fixture Hall 12 was built in Beta12. Its first director later moved to Alpha12."
+   "excerpt": "The Sorrell Mill began by making linen thread for the local markets. Later it switched to woolen blankets, which it sold as far away as the coast until the mill closed in 1934."
   },
   "q07": {
-   "question": "Fixture question 15: in which place was the invented Fixture Hall 15 built?",
+   "question": "What wood was used for the great doors of Harlow Abbey?",
    "a": {
-    "text": "Alpha15",
-    "reason": "Records for hall 15 point to Alpha15 first."
+    "text": "elm",
+    "reason": "It grew along the river below the abbey."
    },
    "b": {
-    "text": "Beta15",
-    "reason": "Records for hall 15 point to Beta15 first."
+    "text": "chestnut",
+    "reason": "It grew in the forest beside the abbey."
    }
   },
   "q08": {
-   "question": "Fixture question 2: in which place was the invented Fixture Hall 2 built?",
+   "question": "Which foundry cast the Brennock Bell?",
    "a": {
-    "text": "Alpha2",
-    "reason": "Records for hall 2 point to Alpha2 first."
+    "text": "the Ormsby foundry",
+    "reason": "It cast most bells in the county."
    },
    "b": {
-    "text": "Beta2",
-    "reason": "Records for hall 2 point to Beta2 first."
+    "text": "the Lisle foundry",
+    "reason": "Its mark appears on bells nearby."
    }
   },
   "q09": {
-   "question": "Fixture question 22: in which place was the invented Fixture Hall 22 built?",
+   "question": "In what year did the Ambry Free Library open?",
    "a": {
-    "text": "Alpha22",
-    "reason": "Records for hall 22 point to Alpha22 first."
+    "text": "1883",
+    "reason": "The town's first library card bears that date."
    },
    "b": {
-    "text": "Beta22",
-    "reason": "Records for hall 22 point to Beta22 first."
+    "text": "1896",
+    "reason": "The building's carved stone shows that date."
    },
-   "excerpt": "Fixture excerpt 22. Fixture Hall 22 was built in Alpha22. Its first director later moved to Beta22."
+   "excerpt": "The Ambry Free Library opened in 1896 with three thousand books given by a shipowner. He had first offered the books to the town in 1883, but the building took years to fund."
   },
   "q10": {
-   "question": "Fixture question 3: in which place was the invented Fixture Hall 3 built?",
+   "question": "How many arches does the Kelver Viaduct have?",
    "a": {
-    "text": "Alpha3",
-    "reason": "Records for hall 3 point to Alpha3 first."
+    "text": "14",
+    "reason": "The county guidebook lists that number."
    },
    "b": {
-    "text": "Beta3",
-    "reason": "Records for hall 3 point to Beta3 first."
+    "text": "22",
+    "reason": "The valley handbook gives that count."
    }
   },
   "q11": {
-   "question": "Fixture question 24: in which place was the invented Fixture Hall 24 built?",
+   "question": "Who led the 1911 survey of the Haskel Moors?",
    "a": {
-    "text": "Alpha24",
-    "reason": "Records for hall 24 point to Alpha24 first."
+    "text": "Daniel Penwick",
+    "reason": "He mapped most of the northern uplands."
    },
    "b": {
-    "text": "Beta24",
-    "reason": "Records for hall 24 point to Beta24 first."
+    "text": "Frederik Oms",
+    "reason": "He ran the county's geological office then."
    },
-   "excerpt": "Fixture excerpt 24. Fixture Hall 24 was built in Alpha24. Its first director later moved to Beta24."
+   "excerpt": "The 1911 survey of the Haskel Moors was led by Daniel Penwick, who spent four months on foot with two assistants. The maps were later printed by Frederik Oms, a publisher in the county town."
   },
   "q12": {
-   "question": "Fixture question 16: in which place was the invented Fixture Hall 16 built?",
+   "question": "Who was the first captain of the steamship Aurelle?",
    "a": {
-    "text": "Alpha16",
-    "reason": "Records for hall 16 point to Alpha16 first."
+    "text": "Jonas Ferrick",
+    "reason": "He commanded the line's other ships early on."
    },
    "b": {
-    "text": "Beta16",
-    "reason": "Records for hall 16 point to Beta16 first."
+    "text": "Willem Strand",
+    "reason": "He was the line's most senior officer."
    }
   },
   "q13": {
-   "question": "Fixture question 9: in which place was the invented Fixture Hall 9 built?",
+   "question": "Who designed the Halvard Botanical Garden?",
    "a": {
-    "text": "Alpha9",
-    "reason": "Records for hall 9 point to Alpha9 first."
+    "text": "Ruth Embry",
+    "reason": "She laid out several civic gardens nearby."
    },
    "b": {
-    "text": "Beta9",
-    "reason": "Records for hall 9 point to Beta9 first."
+    "text": "Conrad Asling",
+    "reason": "He planned several large gardens in town."
    },
-   "excerpt": "Fixture excerpt 9. Fixture Hall 9 was built in Beta9. Its first director later moved to Alpha9."
+   "excerpt": "The first head gardener of the Halvard Botanical Garden, Ruth Embry, added its rock garden and pond. The garden itself was designed by Conrad Asling in 1903 around a pair of glass houses."
   },
   "q14": {
-   "question": "Fixture question 19: in which place was the invented Fixture Hall 19 built?",
+   "question": "What did the Ellery Company mainly export?",
    "a": {
-    "text": "Alpha19",
-    "reason": "Records for hall 19 point to Alpha19 first."
+    "text": "copper",
+    "reason": "The company owned mines in the hills."
    },
    "b": {
-    "text": "Beta19",
-    "reason": "Records for hall 19 point to Beta19 first."
+    "text": "wool",
+    "reason": "Its ships sailed from the sheep country."
    },
-   "excerpt": "Fixture excerpt 19. Fixture Hall 19 was built in Beta19. Its first director later moved to Alpha19."
+   "excerpt": "The warehouses of the Ellery Company on the quay stored wool, which it bought from other merchants for resale. The company made its fortune shipping copper to ports across the North Sea."
   },
   "q15": {
-   "question": "Fixture question 23: in which place was the invented Fixture Hall 23 built?",
+   "question": "How many locks are there on the Ferrin Navigation?",
    "a": {
-    "text": "Alpha23",
-    "reason": "Records for hall 23 point to Alpha23 first."
+    "text": "nine",
+    "reason": "The river falls gently over its length."
    },
    "b": {
-    "text": "Beta23",
-    "reason": "Records for hall 23 point to Beta23 first."
+    "text": "seventeen",
+    "reason": "The valley drops steeply toward the coast."
    },
-   "excerpt": "Fixture excerpt 23. Fixture Hall 23 was built in Beta23. Its first director later moved to Alpha23."
+   "excerpt": "Before the Ferrin Navigation had locks, boats needed seventeen days to make the trip with horses on the towpath. Today it climbs through nine locks between Oskerby and the upper basin."
   },
   "q16": {
-   "question": "Fixture question 21: in which place was the invented Fixture Hall 21 built?",
+   "question": "Which fish was the village of Tarrin known for?",
    "a": {
-    "text": "Alpha21",
-    "reason": "Records for hall 21 point to Alpha21 first."
+    "text": "herring",
+    "reason": "Shoals passed close to the harbor each autumn."
    },
    "b": {
-    "text": "Beta21",
-    "reason": "Records for hall 21 point to Beta21 first."
+    "text": "mackerel",
+    "reason": "Big shoals came close inshore every summer."
    },
-   "excerpt": "Fixture excerpt 21. Fixture Hall 21 was built in Beta21. Its first director later moved to Alpha21."
+   "excerpt": "Boats from Tarrin caught some herring, but most of that catch was sold fresh in nearby towns. The village was known along the coast for its mackerel, which were smoked in sheds by the harbor."
   },
   "q17": {
-   "question": "Fixture question 18: in which place was the invented Fixture Hall 18 built?",
+   "question": "In which town was the Corley Cup first played?",
    "a": {
-    "text": "Alpha18",
-    "reason": "Records for hall 18 point to Alpha18 first."
+    "text": "Ashby Marsh",
+    "reason": "It had the region's first football ground."
    },
    "b": {
-    "text": "Beta18",
-    "reason": "Records for hall 18 point to Beta18 first."
+    "text": "Thornmere",
+    "reason": "Most early county matches took place there."
    }
   },
   "q18": {
-   "question": "Fixture question 8: in which place was the invented Fixture Hall 8 built?",
+   "question": "Which instrument did the folk singer Mara Quill play on stage?",
    "a": {
-    "text": "Alpha8",
-    "reason": "Records for hall 8 point to Alpha8 first."
+    "text": "the fiddle",
+    "reason": "Her recordings open with a bowed melody."
    },
    "b": {
-    "text": "Beta8",
-    "reason": "Records for hall 8 point to Beta8 first."
+    "text": "the concertina",
+    "reason": "Her recordings open with a squeezebox chord."
    },
-   "excerpt": "Fixture excerpt 8. Fixture Hall 8 was built in Alpha8. Its first director later moved to Beta8."
+   "excerpt": "Mara Quill's brother played the concertina on her first two albums before he left the band. On stage, the folk singer always performed with the fiddle, which she had learned from her grandmother."
   },
   "q19": {
-   "question": "Fixture question 17: in which place was the invented Fixture Hall 17 built?",
+   "question": "How many bells hang in the tower of Saint Arno's?",
    "a": {
-    "text": "Alpha17",
-    "reason": "Records for hall 17 point to Alpha17 first."
+    "text": "eight",
+    "reason": "Its ringers' society was large and old."
    },
    "b": {
-    "text": "Beta17",
-    "reason": "Records for hall 17 point to Beta17 first."
+    "text": "six",
+    "reason": "The tower is quite narrow and short."
    }
   },
   "q20": {
-   "question": "Fixture question 5: in which place was the invented Fixture Hall 5 built?",
+   "question": "In which village was the painter Oskar Fennimore born?",
    "a": {
-    "text": "Alpha5",
-    "reason": "Records for hall 5 point to Alpha5 first."
+    "text": "Ruddock Cross",
+    "reason": "His early sketches show its mill pond."
    },
    "b": {
-    "text": "Beta5",
-    "reason": "Records for hall 5 point to Beta5 first."
+    "text": "Saltmere",
+    "reason": "His letters describe it with real affection."
    }
   },
   "q21": {
-   "question": "Fixture question 1: in which place was the invented Fixture Hall 1 built?",
+   "question": "Who composed the Orrin Bay Overture?",
    "a": {
-    "text": "Alpha1",
-    "reason": "Records for hall 1 point to Alpha1 first."
+    "text": "Teodor Malsk",
+    "reason": "He wrote several pieces about the harbor."
    },
    "b": {
-    "text": "Beta1",
-    "reason": "Records for hall 1 point to Beta1 first."
+    "text": "Ilse Varrow",
+    "reason": "She wrote most of the coastal suites."
    }
   },
   "q22": {
-   "question": "Fixture question 10: in which place was the invented Fixture Hall 10 built?",
+   "question": "Which quarry supplied the stone for Redwater Bridge?",
    "a": {
-    "text": "Alpha10",
-    "reason": "Records for hall 10 point to Alpha10 first."
+    "text": "Pellow Edge",
+    "reason": "It supplied stone across the upper valley."
    },
    "b": {
-    "text": "Beta10",
-    "reason": "Records for hall 10 point to Beta10 first."
+    "text": "Gannet Hill",
+    "reason": "It supplied stone for nearby river towns."
    },
-   "excerpt": "Fixture excerpt 10. Fixture Hall 10 was built in Alpha10. Its first director later moved to Beta10."
+   "excerpt": "Stone from Gannet Hill was used only for the small toll house at the eastern end of Redwater Bridge. The bridge itself was built of stone cut at Pellow Edge and brought down the river on barges."
   },
   "q23": {
-   "question": "Fixture question 20: in which place was the invented Fixture Hall 20 built?",
+   "question": "Who painted the ceiling of the Calloway Assembly Rooms?",
    "a": {
-    "text": "Alpha20",
-    "reason": "Records for hall 20 point to Alpha20 first."
+    "text": "Petra Lune",
+    "reason": "She painted several ceilings in the region."
    },
    "b": {
-    "text": "Beta20",
-    "reason": "Records for hall 20 point to Beta20 first."
+    "text": "Adrian Hollis",
+    "reason": "He painted several halls in the region."
    },
-   "excerpt": "Fixture excerpt 20. Fixture Hall 20 was built in Alpha20. Its first director later moved to Beta20."
+   "excerpt": "The ceiling of the Calloway Assembly Rooms was painted by Petra Lune over two summers. The plasterwork was done by Adrian Hollis, who also restored the ceiling after the flood of 1923."
   },
   "q24": {
-   "question": "Fixture question 6: in which place was the invented Fixture Hall 6 built?",
+   "question": "Who was the first mayor of Kestwick?",
    "a": {
-    "text": "Alpha6",
-    "reason": "Records for hall 6 point to Alpha6 first."
+    "text": "Henry Brisco",
+    "reason": "He led the campaign for the town charter."
    },
    "b": {
-    "text": "Beta6",
-    "reason": "Records for hall 6 point to Beta6 first."
+    "text": "Elias Thorne",
+    "reason": "He chaired the council in the years before."
    }
   }
  }
